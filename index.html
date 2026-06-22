@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🚀 SkillForge</h1>
+            <p>Track Your Certifications, Courses & Internships</p>
+        </header>
+
+        <div class="stats">
+
+            <div class="card">
+                <h2 id="certCount">0</h2>
+                <p>Certificates</p>
+            </div>
+
+            <div class="card">
+                <h2 id="courseCount">0</h2>
+                <p>Courses</p>
+            </div>
+
+            <div class="card">
+                <h2 id="internCount">0</h2>
+                <p>Internships</p>
+            </div>
+
+        </div>
+
+        <section class="add-section">
+
+            <input
+                type="text"
+                id="itemInput"
+                placeholder="Enter certificate, course or internship..."
+            >
+
+            <select id="typeSelect">
+                <option value="Certificate">Certificate</option>
+                <option value="Course">Course</option>
+                <option value="Internship">Internship</option>
+            </select>
+
+            <button id="addBtn">Add</button>
+
+        </section>
+
+        <section class="list-section">
+            <h2>Your Learning Journey</h2>
+            <ul id="itemList"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
