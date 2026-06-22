@@ -26,4 +26,4 @@ SkillForge is a web application that helps students track certifications, course
 
 ## Live Demo
 
-https://srujanareddi1.github.io/SkillForge/
+https://srujanareddi1.github.io/SkillForage/
